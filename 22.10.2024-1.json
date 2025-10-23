@@ -1,0 +1,25 @@
+{
+    "name": "Robert Brown",
+    "age": 107,
+    "address": {
+        "street": "Weaver Flat",
+        "city": "Villanuevabury",
+        "state": "Kansas",
+        "zip": "03849"
+    },
+    "contact": {
+        "phone": "5713552813",
+        "servicePhone": "800614934"
+    },
+    "birthday": "1918-15-06",
+    "ip": "204.50.246.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Also tell often sea save nice quite produce. Right along garden fine although. Cold commercial recent collection nature.",
+        "bio": "Determine want future pull show feel. Go system blue author simple matter sit.\nLittle pick military deep her shoulder. Music hair main think. Free strategy small loss."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
