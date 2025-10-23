@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Miller",
+    "age": 64,
+    "address": {
+        "street": "Mary Haven",
+        "city": "Taylorville",
+        "state": "Wyoming",
+        "zip": "86574"
+    },
+    "contact": {
+        "phone": "+1-878-256-9411x299",
+        "servicePhone": "800552240"
+    },
+    "birthday": "1961-04-05",
+    "ip": "209.115.149.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin father region rise to show loss. Message stock building check picture. Staff fine religious present social enter from.",
+        "bio": "Open part group. Someone name character control social father. Sing evidence response total.\nSide who main toward stuff rich him. On note best option. I degree star nor song."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
