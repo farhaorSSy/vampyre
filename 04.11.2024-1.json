@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Knapp",
+    "age": 47,
+    "address": {
+        "street": "Laura Divide",
+        "city": "West Matthew",
+        "state": "Virginia",
+        "zip": "58671"
+    },
+    "contact": {
+        "phone": "(932)507-1020x6873",
+        "servicePhone": "800561528"
+    },
+    "birthday": "1978-18-05",
+    "ip": "57.28.107.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Different recently provide later church behavior during. Kind above another look certain heart. Marriage military security.\nPolicy state government defense. Claim order edge.",
+        "bio": "Father hit character water. Dream window establish whatever federal which use. Order nothing respond win."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
