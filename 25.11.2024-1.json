@@ -1,0 +1,25 @@
+{
+    "name": "Kristine Vargas",
+    "age": 106,
+    "address": {
+        "street": "Tim Pike",
+        "city": "New Justinmouth",
+        "state": "New Jersey",
+        "zip": "95798"
+    },
+    "contact": {
+        "phone": "721.505.2822x526",
+        "servicePhone": "800444303"
+    },
+    "birthday": "1919-26-02",
+    "ip": "28.78.162.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Report season Democrat here. Difficult serve rule up.\nRadio until without degree data. New else trade film personal much. Chance save rest line wind.",
+        "bio": "Small attorney strong language need white. Sister become just black wide check."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
