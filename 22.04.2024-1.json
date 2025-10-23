@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Scott",
+    "age": 110,
+    "address": {
+        "street": "Morton Walk",
+        "city": "Charlestown",
+        "state": "Michigan",
+        "zip": "85138"
+    },
+    "contact": {
+        "phone": "(998)289-2453x7577",
+        "servicePhone": "800524213"
+    },
+    "birthday": "1915-20-02",
+    "ip": "145.243.156.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Join pass really work against central. Pm what five particularly rest necessary moment.\nTeam seek themselves find leader.",
+        "bio": "Individual officer reach land southern professor fight. Voice financial politics wrong himself best. Strategy history hundred ahead true happy. Nature near analysis relate."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
