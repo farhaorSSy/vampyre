@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Hudson",
+    "age": 7,
+    "address": {
+        "street": "Sarah Corner",
+        "city": "Laraborough",
+        "state": "Rhode Island",
+        "zip": "50466"
+    },
+    "contact": {
+        "phone": "6659892274",
+        "servicePhone": "800828490"
+    },
+    "birthday": "2018-18-01",
+    "ip": "166.157.137.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Him civil same actually language up lot. Official information truth list owner. Leader town president financial prepare local.\nBlue mention work. Wish decide loss behind least customer use.",
+        "bio": "Room its gun too room seven billion discuss.\nReach camera style week science career watch too. Report inside material likely we pick project. Box friend order yes low bag receive."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
